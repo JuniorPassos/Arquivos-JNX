@@ -4,29 +4,28 @@ Arquivos testados e compatíveis com AMS 1.11.1 e FW 22.1.0.
 Todos os módulos abaixo possuem suporte aos idiomas Inglês e Português do Brasil.  
 Os arquivos seguem com os nomes abaixo para manter essa ordem de exibição no Menu Tesla (Ultrahand):  
 ```sh
-1_sys-clk -------------------- 2.0.1+r27 
+1_sys-clk -------------------- 2.0.1+r28 
 2_EdiZon --------------------- 1.0.16 
 3_Emuiibo -------------------- 1.1.3 
 4_StatusMonitor -------------- 1.4.1+r3 
 5_FPSLocker ------------------ 3.3.2+r2 
 6_ReverseNX-RT --------------- 2.2.1+r1 
-7_Fizeau --------------------- 2.8.2+r7 
+7_Fizeau --------------------- 2.8.3+ 
 7_SysTune -------------------- 2.1.0+r3 
 8_MasterVolume --------------- 1.2.3+ 
 9_SysModules ----------------- 1.5.3 
-ovlmenu (Ultrahand) ---------- 2.5.2 
+ovlmenu (Ultrahand) ---------- 2.6.5 
 ```
 
 Adicionado também alguns homebrews e complementos:  
 ```sh 
-nx-ovlloader ----------------- 2.0.2 
-sys-clk-hoc ------------------ 2.4.2 
-MissionControl --------------- 0.15.2 
-SaltyNX ---------------------- 1.8.1 
-sphaira ---------------------- 1.0.0 
+nx-ovlloader ----------------- 2.0.4 
+sys-clk-hoc ------------------ 2.6.1.3 
+MissionControl --------------- 0.16.2 
+SaltyNX ---------------------- 2.1.5 
+sphaira ---------------------- 1.1.4 
 Reboot ----------------------- 1.2.2 
-NX Activity Log -------------- 1.5.8 
-TegraExplorer ---------------- 4.2.1 
+NX Activity Log -------------- 1.6.0 
 ```
 Os homebrews **sphaira** e **NX Activity Log** também possuem suporte multi-idioma.  
 
