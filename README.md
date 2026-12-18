@@ -1,6 +1,6 @@
 ## Complementos e Módulos PT-BR para Atmosphère - Nintendo Switch  
 
-Arquivos testados e compatíveis com AMS 1.11.1 e FW 22.1.0.  
+Arquivos testados e compatíveis com AMS 1.12.3 e FW 23.6.0 (ou inferiores).  
 Todos os módulos abaixo possuem suporte aos idiomas Inglês e Português do Brasil.  
 Os arquivos seguem com os nomes abaixo para manter essa ordem de exibição no Menu Tesla (Ultrahand):  
 ```sh
@@ -105,6 +105,7 @@ Os homebrews **sphaira** e **NX Activity Log** também possuem suporte multi-idi
 
 
 ## 📝  
+Tudo isso é possível graças ao  [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)  e **[hekate](https://github.com/CTCaer/hekate)**.  
 Agradecimentos ao **[ppkantorski](https://github.com/ppkantorski)**  por seu grande esforço em trabalhar constantemente no ultrahand e seus complementos.  
 Agradecimentos à todos os desenvolvedores acima por seus respectivos softwares.  
 Arquivos modificados, traduzidos e recompilados para Português do Brasil por **Junior Passos**.  
